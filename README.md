@@ -7,12 +7,15 @@
 An interactive 3D simulation of a personal AI setup where a computer you own does the work,<br>
 Perplexity Computer is called in only when a task needs it, and you approve anything that matters.
 
+### [Open the live demo →](https://local-first-ai-ecosystem.vercel.app)
+
 ![React](https://img.shields.io/badge/React-18-25272b?logo=react&logoColor=61dafb)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-25272b?logo=typescript&logoColor=3178c6)
 ![Three.js](https://img.shields.io/badge/Three.js-React_Three_Fiber-25272b?logo=threedotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-5-25272b?logo=vite&logoColor=ffc92e)
 ![No backend](https://img.shields.io/badge/backend-none-2f9e5b)
 ![Runs offline](https://img.shields.io/badge/runs-offline-2f9e5b)
+[![Deployed on Vercel](https://img.shields.io/badge/deployed_on-Vercel-25272b?logo=vercel&logoColor=white)](https://local-first-ai-ecosystem.vercel.app)
 
 ![The ecosystem mid-mission: three agents working, one cloud request passing the privacy gateway](docs/hero.jpg)
 
@@ -95,6 +98,8 @@ Every cloud request passes the gateway, which classifies it, minimizes internal 
 The engine is deterministic. `compile()` turns a scenario, the settings and any approval decisions into a timed plan; `derive()` reads that plan at a time `t`. Scrubbing, stepping, restarting and changing settings mid-run are all "recompile and read". Agents run one task at a time; different agents run in parallel.
 
 ## Run it
+
+The quickest way is the [live demo](https://local-first-ai-ecosystem.vercel.app). Every push to `main` deploys there through Vercel. To run it locally:
 
 ```bash
 git clone https://github.com/VincentAZ/local-first-ai-ecosystem.git
