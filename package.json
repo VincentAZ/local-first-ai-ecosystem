@@ -38,5 +38,9 @@
     "type": "git",
     "url": "https://github.com/VincentAZ/local-first-ai-ecosystem.git"
   },
-  "homepage": "https://local-first-ai-ecosystem.vercel.app"
+  "homepage": "https://local-first-ai-ecosystem.vercel.app",
+  "author": {
+    "name": "Serpico.ai",
+    "url": "https://serpico.ai"
+  }
 }

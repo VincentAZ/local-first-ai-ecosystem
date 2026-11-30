@@ -437,6 +437,25 @@ input[type='range']::-moz-range-thumb {
 a.icon-btn {
   text-decoration: none;
 }
+
+/* Maker's credit in the control bar: readable, quiet, always in view. */
+.credit {
+  flex: none;
+  padding: 0 6px;
+  font-size: 11.5px;
+  color: var(--ink-soft);
+  white-space: nowrap;
+  text-decoration: none;
+}
+.credit span {
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.credit:hover span {
+  text-decoration-thickness: 2px;
+}
 .intro-scrim {
   position: absolute;
   inset: 0;

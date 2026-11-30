@@ -3,7 +3,7 @@ import { Ban, Check, ChevronDown, ChevronLeft, ChevronRight, ChevronUp, Github, 
 import { live, useSnapshot, useStore } from '../store'
 import { voiceState } from '../narration'
 import { realSeconds } from '../sim/pace'
-import { REPO_URL } from '../config'
+import { CREATOR_URL, REPO_URL } from '../config'
 import { clockString } from '../sim/engine'
 import { INTRO_CLOSE_AT, INTRO_TITLE_END, TOUR } from '../sim/scenarios'
 import { AGENTS, KIND_COLOR, KIND_LABEL, type Kind } from '../sim/world'
@@ -375,9 +375,14 @@ export function IntroOverlay() {
                 </button>
               </div>
               <p className="text-[11.5px] text-faint">Narrated, with captions. About {seconds} seconds.</p>
-              <a className="intro-link" href={REPO_URL} target="_blank" rel="noopener noreferrer">
-                <Github size={13} aria-hidden /> Source on GitHub
-              </a>
+              <p className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+                <a className="intro-link" href={REPO_URL} target="_blank" rel="noopener noreferrer">
+                  <Github size={13} aria-hidden /> Source on GitHub
+                </a>
+                <a className="intro-link" href={CREATOR_URL} target="_blank" rel="noopener noreferrer">
+                  Created by Serpico.ai
+                </a>
+              </p>
             </div>
           )}
         </div>

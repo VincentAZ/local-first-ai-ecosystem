@@ -168,3 +168,11 @@ Opening the page with `#qa` exposes `window.__seek(t)` and a few state objects f
 React 18, TypeScript, Three.js, React Three Fiber, Drei, GSAP, Zustand, Tailwind CSS, Lucide icons, Vite.
 
 Fonts: Bricolage Grotesque, IBM Plex Sans and IBM Plex Mono (SIL Open Font License), bundled through `@fontsource`. Narration: generated with Kokoro-82M (Apache 2.0).
+
+---
+
+<div align="center">
+
+Created by [Serpico.ai](https://serpico.ai)
+
+</div>

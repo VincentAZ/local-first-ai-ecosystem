@@ -24,7 +24,7 @@ import {
   Clapperboard,
   Github,
 } from 'lucide-react'
-import { REPO_URL } from '../config'
+import { CREATOR_URL, REPO_URL } from '../config'
 import { clock, useSnapshot, useStore, type Nav, type ViewName } from '../store'
 import { clockString } from '../sim/engine'
 
@@ -254,9 +254,12 @@ export function ControlBar() {
           <span className="sr-only md:hidden">Traffic</span>
         </button>
 
+        <a className="credit ml-auto hidden md:block" href={CREATOR_URL} target="_blank" rel="noopener noreferrer">
+          Created by <span>Serpico.ai</span>
+        </a>
         <button
           type="button"
-          className="icon-btn ml-auto"
+          className="icon-btn ml-auto md:ml-1"
           title="Fullscreen (F)"
           aria-label={full ? 'Exit fullscreen' : 'Fullscreen'}
           onClick={() => toggleFullscreen()}
@@ -264,6 +267,10 @@ export function ControlBar() {
           {full ? <Minimize size={15} /> : <Maximize size={15} />}
         </button>
       </div>
+      {/* On narrow screens the control row scrolls sideways, so the credit gets its own line. */}
+      <a className="credit block pt-1 text-center md:hidden" href={CREATOR_URL} target="_blank" rel="noopener noreferrer">
+        Created by <span>Serpico.ai</span>
+      </a>
     </footer>
   )
 }
