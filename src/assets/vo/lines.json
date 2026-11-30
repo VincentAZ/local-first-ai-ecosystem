@@ -1,0 +1,58 @@
+{
+ "title": {
+  "text": "Local First. The personal AI ecosystem.",
+  "dur": 3.22
+ },
+ "n1": {
+  "text": "It starts with a computer you own. Always on, running your own AI models.",
+  "dur": 4.7
+ },
+ "n2": {
+  "text": "Beside it, a private vault. Your documents, records and memory, local by default.",
+  "dur": 5.23
+ },
+ "n3": {
+  "text": "Six specialist agents form your digital workforce.",
+  "dur": 3.0
+ },
+ "n4": {
+  "text": "Beyond your walls sits Perplexity Cloud, reachable only through a privacy gateway.",
+  "dur": 5.23
+ },
+ "n5": {
+  "text": "And you. Every objective starts at your desk, and every result returns to it.",
+  "dur": 4.68
+ },
+ "m1": {
+  "text": "You ask. The orchestrator splits the job and routes each piece. Private work stays home, on your own models.",
+  "dur": 6.74
+ },
+ "m2": {
+  "text": "A request carrying account numbers is stopped at the gateway.",
+  "dur": 3.41
+ },
+ "m3": {
+  "text": "A public question passes, and Perplexity Cloud answers on demand.",
+  "dur": 4.22
+ },
+ "m4": {
+  "text": "Anything with real-world consequences waits for you.",
+  "dur": 3.1
+ },
+ "m5": {
+  "text": "You approve. Only then does it go.",
+  "dur": 2.14
+ },
+ "m6": {
+  "text": "Everything comes together as one finished result, delivered to you.",
+  "dur": 3.79
+ },
+ "close": {
+  "text": "Local first. Cloud on demand. Human in control.",
+  "dur": 3.38
+ },
+ "c1": {
+  "text": "The agents share what they found.",
+  "dur": 1.78
+ }
+}
